@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>About Codingal</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Roboto+Slab:wght@200;400;600;900&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Roboto Slab', serif;
+      background: linear-gradient(135deg, #0a0f3c 0%, #1c245d 40%, #302b63 100%);
+      color: white;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .about {
+      padding: 5rem 2rem;
+      position: relative;
+    }
+
+    .about .content-box {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 3rem;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about .content-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 60px rgba(249, 178, 52, 0.2);
+    }
+
+    .about h3 {
+      font-family: 'Baloo Tamma 2', cursive;
+      font-weight: 700;
+      color: #f9b234;
+      letter-spacing: 1px;
+    }
+
+    .about h1 {
+      font-family: 'Baloo Tamma 2', cursive;
+      font-weight: 800;
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about p {
+      line-height: 1.8;
+      font-size: 1.05rem;
+      color: #f2f2f2;
+    }
+
+    .about img {
+      border-radius: 15px;
+      max-width: 100%;
+      height: auto;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      transition: transform 0.4s ease;
+    }
+
+    .about img:hover {
+      transform: scale(1.03);
+    }
+
+    .btn-warning-custom {
+      background-color: transparent;
+      border: 2px solid #f9b234;
+      color: #f9b234;
+      border-radius: 30px;
+      padding: 0.6rem 1.8rem;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn-warning-custom:hover {
+      background-color: #f9b234;
+      color: #0c1445;
+      transform: translateY(-3px);
+      box-shadow: 0 0 15px rgba(249, 178, 52, 0.5);
+    }
+
+    @media (max-width: 768px) {
+      .about .row {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .about .content-box {
+        padding: 2rem;
+      }
+
+      .about h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- About Section -->
+  <section id="about" class="about container-fluid">
+    <div class="row align-items-center justify-content-center">
+      <!-- Left side image -->
+      <div class="col-md-5 text-center mb-4 mb-md-0" data-aos="fade-right">
+        <img src="https://www.eurokidsindia.com/blog/wp-content/uploads/2023/08/introduction-to-coding.jpg"
+          alt="Kids learning to code illustration" class="img-fluid" />
+      </div>
+
+      <!-- Right side text -->
+      <div class="col-md-6" data-aos="fade-left">
+        <div class="content-box">
+          <h3>About Codingal</h3>
+          <h1>Inspiring Young Minds</h1>
+          <p>
+            <b class="text-warning">Codingal</b> is on a mission to inspire school kids to
+            <b class="text-warning">fall in love with coding</b>. Coding helps develop logical thinking
+            and problem-solving skills, paving the way for future innovators and creators.
+          </p>
+          <p>
+            Learning to code enhances creativity and critical thinking. It empowers kids to interact with
+            technology confidently and prepares them to become the <b class="text-warning">creators of the future</b>.
+          </p>
+          <button class="btn-warning-custom mt-3">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+
+  <!-- AOS Animation JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+</body>
+
+</html>
